@@ -24,7 +24,7 @@ the route name and description of the subway line
  
 
 You can use this screenshot below as a guide:
- 
+ ![](https://github.com/micklinISgood/NYCMTA/blob/master/NYCMTA.png)
 
 
 (Table can swipe up and down.)
